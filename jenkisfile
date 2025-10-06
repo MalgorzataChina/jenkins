@@ -3,10 +3,10 @@ pipeline {
   stages {
     stage('Checkout') {
       steps {
-        echo 'Do the checkout'
+        git url: 'https://github.com/lukaszgolojuch/PlaywrightTests', branch: "$params.BRANCH"
         }
       }
-    stage('Run test') {
+    stage('Run Gradle Tests') {
       steps {
         echo 'Do the checkout'
         }
