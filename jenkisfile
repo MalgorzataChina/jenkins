@@ -4,10 +4,11 @@ pipeline {
     stage('Checkout') {
       steps {
         echo 'Do the checkout'
-}
-    }
+        }
+      }
     stage('Run test') {
-      echo 'Do the checkout'
-    }
-  }
+      steps {
+        echo 'Do the checkout'
+        }
+      }
 }
